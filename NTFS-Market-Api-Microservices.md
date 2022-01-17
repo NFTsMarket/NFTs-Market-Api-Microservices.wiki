@@ -38,6 +38,11 @@ El servicio de usuario cuenta con unas series de implementaciones las cuales son
 * Para la implementación del social login, configuramos el proyecto de firebase y utilizamos el sdk de ellos para configurar todo lo necesario en el proyecto para permitir el social Login.
 * Mecanismo de autenticación usando JWT, el paquete jsonwebtokens. Además de la creación del middleware para el authorized roles para los demás servicios con el objetivo de tener rutas: publica, para clientes y admins.
 * Para la comunicación con todos los microservicios, cree el proyecto de GCP, "archis-market" con el cual cree todos los tópicos y subscriciones para los microservicios y así puedan emitir y escuchar mensajes de otros microservicios. 
+* Como se vio en el apartado anterior, se implemento un Microservicio utilizando arquitectura Serverless, el cual su objetivo es la subida de archivos al cloud storage de google, recibiendo un trigger del servicio de usuario mediante pubsub para este.
+* Utilización de cloud storages(equivalente a S3) para los perfiles de usuario.
+* Consumo de api-externas para la actualización de los schemas federados, para la implementación de sengrid utilizando su api-key para los envíos de correos.
+* Utilización de logging para mantener en una consola centralizada todo lo que pasa en los microservicios que he desarrollado.
+* Para el caching por defecto usamos el modulo de nestjs, para hacer un caching de las peticiones, y un interceptor para el tema relacionado con las imagenes. 
 
 El API-gateway utiliza el Servicio de apollo studio para mantener al gateway actualizado con una tasa de refresco de 5 segundos. Para servir de enlace para los otros servicios se utilizó la herramienta de create-proxy-middlewares, para así dirigir los request a dichos servicios desarrollado por los demás miembros del equipo. 
 
@@ -52,5 +57,6 @@ Soporte a otros equipos con la implementación del JWT, PubSub entre otras 13 ho
 ![Apollo Studio](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20063009.png)
 ![Firebase - Ntfs-Market](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20063901.png)
 ![Archis Market Project](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20070627.png)
+![Logging](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20072352.png)
 
 
