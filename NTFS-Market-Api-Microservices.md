@@ -1,5 +1,6 @@
-Welcome to the NFTs-Market-Api-Microservices wiki!
+# NFTS Market
 
-Members of this sub-team:
-(David Bujosa)[https://github.com/bujosa]
+## Members of this sub-team:
+* [David Bujosa](https://github.com/bujosa) - Backend Developer
+* [Jose Sandoval](https://github.com/goritm) - Frontend Developer
 
