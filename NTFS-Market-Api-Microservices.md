@@ -24,6 +24,7 @@
 * Apollo Studio for Graphql [Página Oficial](https://studio.apollographql.com/)
 * Apollo Graphql for Schemas [Página Oficial](https://www.apollographql.com/)
 * MongoDB Atlas for Database persistence [Página Oficial de Mongo DB Atlas](https://www.mongodb.com/atlas/database)
+* NestJS Framework [Documentación de NestJS](https://docs.nestjs.com/)
 
 ## Nivel de Acabado
 El nivel acabado del proyecto es un 10
