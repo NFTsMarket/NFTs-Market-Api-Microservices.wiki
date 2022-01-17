@@ -59,5 +59,6 @@ Soporte a otros equipos con la implementación del JWT, PubSub entre otras 13 ho
 ![Firebase - Ntfs-Market](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20063901.png)
 ![Archis Market Project](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20070627.png)
 ![Logging](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20072352.png)
-
+![Testing](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20072843.png)
+![Cloud Storage](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20072938.png)
 
