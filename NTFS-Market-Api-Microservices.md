@@ -35,6 +35,7 @@
 * [Jest](https://jestjs.io/) - Framework de pruebas de JavaScript.
 * [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/) - Conjunto de helpers que permiten probar componentes de React de una manera más sencilla.
 * [React Hook Form](https://react-hook-form.com/) - Librería para facilitar el manejo del estado de los formularios en la app.
+* [Firebase Authentication](https://firebase.google.com/docs/auth) - Plataforma usada para el social login.
 
 
 ## Nivel de Acabado
@@ -56,13 +57,31 @@ El servicio de usuario cuenta con unas series de implementaciones las cuales son
 * Utilización de logging para mantener en una consola centralizada todo lo que pasa en los microservicios que he desarrollado.
 * Para el caching por defecto usamos el modulo de nestjs, para hacer un caching de las peticiones, y un interceptor para el tema relacionado con las imágenes. 
 
-El API-gateway utiliza el Servicio de apollo studio para mantener al gateway actualizado con una tasa de refresco de 5 segundos. Para servir de enlace para los otros servicios se utilizó la herramienta de create-proxy-middlewares, para así dirigir los request a dichos servicios desarrollado por los demás miembros del equipo. 
+El API-gateway utiliza el Servicio de apollo studio para mantener al gateway actualizado con una tasa de refresco de 5 segundos. Para servir de enlace para los otros servicios se utilizó la herramienta de create-proxy-middlewares, para así dirigir los requests a dichos servicios desarrollado por los demás miembros del equipo. 
 
-El servicio de notification, para el uso de envió de los correos, utiliza los paquetes de sengrid el cual con un api-key ya configurado enviamos los correos a los usuarios, cuando el servicio de usuario envía los messages al pubsub, este hace handlers de esto para procesar dichos request internos.
+El servicio de notification, para el uso de envío de los correos, utiliza los paquetes de Sendgrid el cual con un api-key ya configurado enviamos los correos a los usuarios, cuando el servicio de usuario envía los messages al pubsub, este hace handlers de esto para procesar dichos requests internos.
+
+De la parte del frontend, se hacen las siguientes implementaciones:
+* Seteo inicial del proyecto y del repositorio
+* Creación del layout de la aplicación, principalmente el Navbar
+* Creación del auth flow (login y signup)
+* Creación de context para Auth y Apollo
+* Validación de los forms de Auth
+* Creación de funcionalidad "forgot password" y "confirm mail"
+* Creación de la página de perfil, con funcionalidad para cambiar foto de perfil y contraseña
+* Uso de Apollo Client para consumir API en GraphQL, y fetch para consumo del API REST para el upload de profile picture.
+* Implementación de Firebase para el social login
+* Seteo de despliegue continuo con Netlify
+* Testing de los componentes con Jest y React Testing Library
+
+Se estructura el código de manera que cada componente tiene una finalidad específica y para tratar de reducir la repetición de código al máximo. Asimismo, se crea un contexto global del usuario, para poder acceder a la información del mismo desde cualquier componente.
+
 
 ### Análisis De Esfuerzo
-Para el desarrollo del backend aproximadamente más de 124 horas a lo largo de los dos meses.
+Para el desarrollo del Backend aproximadamente más de 124 horas a lo largo de los dos meses.
 Soporte a otros equipos con la implementación del JWT, PubSub entre otras 13 horas.
+Para el desarrollo del Frontend aproximadamente unas ~40 horas a lo largo de los dos meses.
+Soporte a otros equipos con reviews de PRs, dudas y demás del frontend una 4 horas.
 
 
 ## Evidencias del backend
@@ -74,3 +93,5 @@ Soporte a otros equipos con la implementación del JWT, PubSub entre otras 13 ho
 ![Cloud Storage](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20072938.png)
 
 ## Evidencias del frontend
+
+
