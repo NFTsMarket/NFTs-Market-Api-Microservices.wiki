@@ -35,7 +35,7 @@ El servicio de usuario cuenta con unas series de implementaciones las cuales son
 * La documentación de los mutations y queries fue hecha utilizando la herramienta de Apollo-Graphql.
 * Uso de apollo federation para exponer los schemas federados de los microservicios en este caso user-service, hacia el api-gateway
 * Utilización de REST para la implementación del upload picture 
-* Para las pruebas usamos a [Jest Documentation](https://jestjs.io/). 
+* Para las pruebas usamos a Jest [Documentación Oficial](https://jestjs.io/). 
 * Para la implementación del social login, configuramos el proyecto de firebase y utilizamos el sdk de ellos para configurar todo lo necesario en el proyecto para permitir el social Login.
 * Mecanismo de autenticación usando JWT, el paquete jsonwebtokens. Además de la creación del middleware para el authorized roles para los demás servicios con el objetivo de tener rutas: publica, para clientes y admins.
 * Para la comunicación con todos los microservicios, cree el proyecto de GCP, "archis-market" con el cual cree todos los tópicos y subscriciones para los microservicios y así puedan emitir y escuchar mensajes de otros microservicios. 
