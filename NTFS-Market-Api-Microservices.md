@@ -79,7 +79,7 @@ Se estructura el código de manera que cada componente tiene una finalidad espec
 
 ### Análisis De Esfuerzo
 Para el desarrollo del Backend aproximadamente más de 124 horas a lo largo de los dos meses.
-Soporte a otros equipos con la implementación del JWT, PubSub entre otras 13 horas.
+Soporte a otros equipos con la implementación del JWT, PubSub, integracion con el frontend, wallet services issues entre otras 22 horas.
 Para el desarrollo del Frontend aproximadamente unas ~40 horas a lo largo de los dos meses.
 Soporte a otros equipos con reviews de PRs, dudas y demás del frontend una 4 horas.
 
