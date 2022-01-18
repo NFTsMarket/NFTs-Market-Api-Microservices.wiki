@@ -84,14 +84,5 @@ Para el desarrollo del Frontend aproximadamente unas ~40 horas a lo largo de los
 Soporte a otros equipos con reviews de PRs, dudas y demás del frontend una 4 horas.
 
 
-## Evidencias del backend
-![Apollo Studio](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20063009.png)
-![Firebase - Ntfs-Market](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20063901.png)
-![Archis Market Project](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20070627.png)
-![Logging](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20072352.png)
-![Testing](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20072843.png)
-![Cloud Storage](https://storage.googleapis.com/ntfs-files-storages/Screenshot%202022-01-17%20072938.png)
-
-## Evidencias del frontend
 
 
